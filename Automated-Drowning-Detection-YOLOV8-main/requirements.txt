@@ -1,0 +1,6 @@
+
+streamlit
+# Use a flexible ultralytics spec so pip can select a version compatible with your Python
+ultralytics>=8.0
+opencv-python
+numpy
